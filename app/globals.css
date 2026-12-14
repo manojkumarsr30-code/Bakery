@@ -1,0 +1,8 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+body{background:#FBF4E8;color:#3B2417;font-family:var(--font-body),sans-serif}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:.8rem 1.6rem;border-radius:999px;font-weight:600;transition:all .3s;border:1.5px solid #3B2417}
+.btn-dark{background:#3B2417;color:#FBF4E8}.btn-dark:hover{background:#C68B4E;border-color:#C68B4E}
+.btn-line:hover{background:#3B2417;color:#FBF4E8}
+.link-u{position:relative}.link-u:after{content:"";position:absolute;left:0;bottom:-4px;height:1.5px;width:100%;background:#C68B4E;transform:scaleX(0);transform-origin:right;transition:transform .4s}
+.link-u:hover:after{transform:scaleX(1);transform-origin:left}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
